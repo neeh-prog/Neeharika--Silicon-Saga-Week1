@@ -105,13 +105,13 @@ always @(*) begin
 end
 endmodule
 ```
-![in_comp_if]()
+![in_comp_if](./assets/L1.png)
 
 ---
 
 ### Lab 2: Synthesis Result of Lab 1
 
-![incomp_synth]()
+![incomp_synth](./assets/L2.png)
 
 ---
 ### Lab 3: Nested If-Else
@@ -126,12 +126,12 @@ always @(*) begin
 end
 endmodule
 ```
-![icomp2]()
+![icomp2](./assets/L3.png)
 
 ---
 ### Lab 4: Synthesis Result of Lab 3
 
-![incomp2synth]()
+![incomp2synth](./assets/L4.png)
 
 ---
 ### Lab 5: Complete Case Statement
@@ -147,14 +147,14 @@ always @(*) begin
 end
 endmodule
 ```
-![compcase]()
+![compcase](./assets/L5.png)
 
 ---
 
 
 ### Lab 6: Synthesis Result of Lab 5
 
-![compcase_synth]()
+![compcase_synth](./assets/L6.png)
 
 ---
 ### Lab 7: Incomplete Case Handling
@@ -175,7 +175,7 @@ always @(*) begin
 end
 endmodule
 ```
-![badcase]()
+![badcase](./assets/L7.png)
 
 ---
 ### Lab 8: Partial Assignments in Case
@@ -201,7 +201,7 @@ always @(*) begin
 end
 endmodule
 ```
-![partialassignments]()
+![partialassignments](./assets/L8.png)
 
 ---
 
@@ -270,7 +270,7 @@ always @(*) begin
 end
 endmodule
 ```
-![mux_generate]()
+![mux_generate](./assets/L9.png)
 
 ---
 ### Lab 10: 8-to-1 Demux Using Case
@@ -299,7 +299,7 @@ always @(*) begin
 end
 endmodule
 ```
-![demux-case]()
+![demux-case](./assets/L10.png)
 
 ---
 ### Lab 11: 8-to-1 Demux Using For Loop
@@ -323,7 +323,7 @@ always @(*) begin
 end
 endmodule
 ```
-![demux-generate]()
+![demux-generate](./assets/L11.png)
 
 ---
 ### Lab 12: 8-bit Ripple Carry Adder with Generate Block
@@ -350,7 +350,7 @@ assign sum[7:0] = int_sum;
 assign sum[8] = int_co[7];
 endmodule
 ```
-![rca_org]()
+![rca_org](./assets/L12.png)
 
 ---
 ### Full Adder Module (Reusable)

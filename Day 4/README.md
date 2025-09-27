@@ -100,7 +100,7 @@ module ternary_operator_mux(input i0, i1, sel, output y);
   assign y = sel ? i1 : i0;
 endmodule
 ```
-![lab1](./assets/day3%20lab1.png)
+![lab1](./assets/lab1.png)
 
 ---
 
@@ -110,7 +110,7 @@ _Follow the standard Yosys synthesis flow._
 ```shell
 yosys -p "synth -top ternary_operator_mux; write_verilog ternary_operator_mux_synth.v" ternary_operator_mux.v
 ```
-![lab2]()
+![lab2](./assets/lab2.png)
 
 ---
 
@@ -121,7 +121,7 @@ Inspect the generated gate-level netlist
 iverilog /path/to/primitives.v /path/to/sky130_fd_sc_hd.v ternary_operator_mux.v testbench.v -o mux_gls.out
 vvp mux_gls.out
 ```
-![lab3]()
+![lab3](./assets/day4%20l3.png)
 
 ---
 
@@ -152,7 +152,7 @@ always @ (*) begin
 end
 ```
 
-![lab4]()
+![lab4](./assets/day5%20l4.png)
 
 ---
 
@@ -161,7 +161,7 @@ end
 Perform GLS on the `bad_mux`.  
 Expect simulation mismatches or warnings due to above issues.
 
-![lab5]()
+![lab5](./assets/day4%20l5.png)
 
 ---
 ### Lab 6: Synthesize & Observe
@@ -184,7 +184,7 @@ always @ (*) begin
   d = x & c;
 end
 ```
-![lab6]()
+![lab6](./assets/day4%20l6.png)
 
 ---
 
