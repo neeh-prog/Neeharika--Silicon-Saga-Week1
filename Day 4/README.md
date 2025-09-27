@@ -100,7 +100,7 @@ module ternary_operator_mux(input i0, i1, sel, output y);
   assign y = sel ? i1 : i0;
 endmodule
 ```
-![lab1]()
+![lab1](./assets/day3%20lab1.png)
 
 ---
 
